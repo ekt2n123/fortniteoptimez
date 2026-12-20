@@ -1,28 +1,242 @@
 <!DOCTYPE html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Комплект оптимизации CS2 — FPS Boost и autoexec</title>
-<style>body{font-family:Arial,sans-serif;background:#0d1320;color:#eef;max-width:780px;margin:auto;padding:24px;line-height:1.5}a{color:#37e6a0}li{margin:10px 0}span{color:#a8b5c7}h2{color:#37e6a0;font-size:20px;margin-top:0}.b{display:inline-block;background:#28d995;color:#06150f;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:bold;margin:4px 6px 4px 0}.card{background:#111c2c;border:1px solid #263c4c;border-radius:14px;padding:18px 22px;margin:18px 0}.tag{display:inline-block;background:#1d3147;color:#9fd8ff;border-radius:6px;padding:1px 8px;font-size:13px;margin-left:6px}</style></head>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS2 — понятная оптимизация</title>
+  <meta name="description" content="Пошаговая оптимизация Counter-Strike 2: autoexec, графика и видеокарта.">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
 <body>
-<h1>Комплект оптимизации CS2 — FPS Boost и autoexec</h1>
-<p>Универсальный комплект для Windows 10/11. Начните с инструкции, затем выберите гайд под свою видеокарту и пресет графики.</p>
-<div class="card"><h2>1. Инструкция и скрипты Windows</h2><ul>
-<li><a class="b" href="00_START_HERE.txt" download="00_START_HERE.txt">⬇ 00_START_HERE.txt</a><br><span>Начните отсюда: как выбрать гайд и пресет, порядок действий.</span></li>
-<li><a class="b" href="01_OPTIMIZE_WINDOWS.bat" download="01_OPTIMIZE_WINDOWS.bat">⬇ 01_OPTIMIZE_WINDOWS.bat</a><br><span>Оптимизация Windows: план питания, Game Mode, отключение фоновой записи, очистка кэша шейдеров и DNS.</span></li>
-<li><a class="b" href="02_ROLLBACK.bat" download="02_ROLLBACK.bat">⬇ 02_ROLLBACK.bat</a><br><span>Откат: возвращает настройки Windows в исходное состояние.</span></li>
-</ul></div>
-<div class="card"><h2>2. Конфиг и настройки CS2</h2><ul>
-<li><a class="b" href="autoexec.cfg" download="autoexec.cfg">⬇ autoexec.cfg</a><br><span>Готовый autoexec.cfg (fps_max 0 — без ограничения; как выставить свой лимит — в комментарии внутри).</span></li>
-<li><a class="b" href="guide_install.txt" download="guide_install.txt">⬇ guide_install.txt</a><br><span>Как установить autoexec.cfg, добавить +exec autoexec.cfg и замерить FPS.</span></li>
-<li><a class="b" href="guide_cs2_video.txt" download="guide_cs2_video.txt">⬇ guide_cs2_video.txt</a><br><span>Настройки графики CS2: пресеты для слабого, среднего и мощного ПК.</span></li>
-</ul></div>
-<div class="card"><h2>3. Выберите гайд под свою видеокарту</h2><ul>
-<li><a class="b" href="guide_nvidia.txt" download="guide_nvidia.txt">⬇ guide_nvidia.txt</a> <span class="tag">NVIDIA</span><br><span>Настройка панели управления NVIDIA.</span></li>
-<li><a class="b" href="guide_amd.txt" download="guide_amd.txt">⬇ guide_amd.txt</a> <span class="tag">AMD</span><br><span>Настройка AMD Software: Adrenalin Edition.</span></li>
-<li><a class="b" href="guide_intel.txt" download="guide_intel.txt">⬇ guide_intel.txt</a> <span class="tag">Intel</span><br><span>Настройка графики Intel (UHD / Iris / Arc).</span></li>
-</ul></div>
-<div class="card">
-<p><b>Как скачать:</b> нажмите на кнопку нужного файла — он сохранится в папку «Загрузки». Если файл открылся в браузере как текст, нажмите правой кнопкой мыши → «Сохранить как…» и сохраните с тем же именем.</p>
-<p><b>Запуск .bat:</b> правой кнопкой мыши по файлу → «Запуск от имени администратора». Надписи в .bat на английском — так они корректно работают на любой Windows. <b>02_ROLLBACK.bat</b> возвращает настройки Windows назад.</p>
+  <a class="skip" href="#steps">К шагам</a>
+  <header class="top">
+    <a class="brand" href="../index.html">Игры <span>без лагов</span></a>
+    <div class="top-meta">Windows 10 / 11</div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="kicker">Комплект CS2</div>
+      <h1>Сделайте CS2 плавнее</h1>
+      <p class="lead">Скачайте один конфиг, выберите свой ПК и видеокарту, затем следуйте шагам на этой странице.</p>
+      <div class="pills">
+        <div class="pill"><b>5–15 минут</b> · обычно столько занимает установка</div>
+        <div class="pill"><b>Безопасно</b> · личные файлы не трогаем</div>
+        <div class="pill"><b>Можно вернуть</b> · одной кнопкой</div>
+        <div class="pill"><b>Вы сами выбираете</b> · ПК и видеокарту</div>
+      </div>
+    </section>
+    <div id="steps">
+      
+<section class="step">
+  <div class="step-head"><div class="badge">1</div><div><h2>Выберите свой компьютер</h2><p>После выбора появятся пресет графики и гайд видеокарты.</p></div></div>
+  <div class="step-body"><div class="picker" data-picker data-need-pc="true" data-need-gpu="true">
+<div class="pick-label">1. Какой у вас компьютер?</div><div class="choices pc">
+<button type="button" class="choice" data-pick="pc" data-value="low" aria-pressed="false"><strong>Слабый ПК / ноутбук</strong><span>Старый компьютер, 8 ГБ памяти или встроенная графика</span></button>
+<button type="button" class="choice" data-pick="pc" data-value="mid" aria-pressed="false"><strong>Средний ПК</strong><span>Например GTX 1650 / RX 570 / RTX 3050 и похожие</span></button>
+<button type="button" class="choice" data-pick="pc" data-value="high" aria-pressed="false"><strong>Мощный ПК</strong><span>Например RTX 3060 / RX 6700 и мощнее</span></button>
 </div>
-<p>Если что-то не скачивается или не получается — напишите в чат заказа на Playerok, поможем.</p>
-</body></html>
+<div class="pick-label">2. Какая у вас видеокарта?</div><div class="choices gpu">
+<button type="button" class="choice" data-pick="gpu" data-value="nvidia" aria-pressed="false"><strong>NVIDIA</strong><span>Видеокарты GeForce GTX / RTX</span></button>
+<button type="button" class="choice" data-pick="gpu" data-value="amd" aria-pressed="false"><strong>AMD</strong><span>Видеокарты Radeon RX</span></button>
+<button type="button" class="choice" data-pick="gpu" data-value="intel" aria-pressed="false"><strong>Intel</strong><span>Встроенная UHD / Iris или Arc</span></button>
+</div>
+<p class="soft">Не знаете видеокарту? Нажмите Ctrl+Shift+Esc → «Производительность» → «Графический процессор».</p>
+<div class="need-pick" data-when-wait data-pick-summary>Сначала выберите компьютер и видеокарту — ниже появятся только ваши кнопки.</div>
+<div class="picked-ok hide" data-when-ready data-pick-summary></div>
+</div></div>
+</section>
+
+<section class="step">
+  <div class="step-head"><div class="badge">2</div><div><h2>Поставьте конфиг CS2</h2><p>Этот файл нужен всем, независимо от компьютера.</p></div></div>
+  <div class="step-body">
+    <div class="meta-row"><span class="chip">Что это даёт: меньше задержка и стабильнее кадры</span><span class="chip">Около 5 минут</span></div>
+    <div class="btn-row"><a class="btn" href="autoexec.cfg" download="autoexec.cfg">⬇ Скачать конфиг CS2</a></div>
+    <ol class="plain">
+      <li>Замерьте FPS «до»: Настройки → Игра → включите консоль, введите <code>cl_showfps 1</code>, сыграйте матч.</li>
+      <li>Закройте CS2.</li>
+      <li>Steam → Библиотека → правой кнопкой по Counter-Strike 2 → Управление → Просмотреть локальные файлы. Откройте папку <code>game\csgo\cfg\</code>.</li>
+      <li>Скопируйте свой config.cfg на рабочий стол — это запасная копия.</li>
+      <li>Положите скачанный autoexec.cfg в папку cfg.</li>
+      <li>Steam → свойства CS2 → параметры запуска: <code>+exec autoexec.cfg</code>. Можно добавить <code>-novid</code>.</li>
+      <li>Запустите игру. В консоли должна появиться надпись, что autoexec загружен.</li>
+    </ol>
+    <div class="note">Сейчас в конфиге стоит fps_max 0 — без ограничения. Если хотите свой лимит, замените 0 на число: обычно герцовка монитора плюс 20–50. Если файл сохранился как autoexec.cfg.txt, включите в Проводнике «Расширения имён файлов» и уберите лишнее .txt.</div>
+    <div data-when-ready>
+      <h3>Графика в игре под ваш ПК</h3>
+      <p>Откройте CS2 → Настройки → Видео → расширенные настройки. Для всех: полный экран, родное разрешение, максимальная герцовка, V-Sync выкл.</p>
+      <div data-pc="low">
+      <p>Слабый ПК: минимум настроек, максимум FPS.</p>
+      <ul class="plain">
+        <li>FSR — производительность или баланс</li>
+        <li>Глобальные тени — низкое, динамические тени — все</li>
+        <li>Модели/текстуры, шейдеры, частицы — низкие</li>
+        <li>Ambient Occlusion — выкл., MSAA — нет</li>
+        <li>Если FPS всё равно мало, снизьте разрешение до 1280×960 или 1600×900</li>
+      </ul>
+    </div>
+      <div data-pc="mid">
+      <p>Средний ПК: баланс картинки и FPS.</p>
+      <ul class="plain">
+        <li>FSR — выкл.</li>
+        <li>Глобальные тени — среднее, динамические тени — все</li>
+        <li>Модели/текстуры — средняя, фильтрация 4x</li>
+        <li>Шейдеры и частицы — низкие</li>
+        <li>MSAA — 2x</li>
+      </ul>
+    </div>
+      <div data-pc="high">
+      <p>Мощный ПК: выше качество при стабильном FPS.</p>
+      <ul class="plain">
+        <li>FSR — выкл.</li>
+        <li>Глобальные тени — высокое, динамические тени — все</li>
+        <li>Модели/текстуры — средняя или высокая, фильтрация 8x–16x</li>
+        <li>Шейдеры и частицы лучше оставить низкими: FPS выше, картинка почти та же</li>
+        <li>MSAA — 4x</li>
+      </ul>
+    </div>
+      <p class="soft">Тени игроков лучше оставить включёнными: так проще заметить противника.</p>
+    </div>
+    <p class="btn-row"><a class="btn-secondary" href="guide_install.txt" download="guide_install.txt">⬇ Скачать текстовую инструкцию</a> <a class="btn-secondary" href="guide_cs2_video.txt" download="guide_cs2_video.txt">⬇ Скачать пресеты графики</a></p>
+  </div>
+</section>
+
+<section class="step" data-when-ready>
+  <div class="step-head"><div class="badge">3</div><div><h2>Настройте видеокарту</h2><p>Показан только гайд выбранной видеокарты.</p></div></div>
+  <div class="step-body">
+    
+<div data-gpu="nvidia">
+  <p>Сначала обновите драйвер: приложение NVIDIA App или сайт nvidia.com → «Драйверы». Потом перезагрузите ПК.</p>
+  <ol class="plain">
+    <li>Правой кнопкой по рабочему столу → «Панель управления NVIDIA». Если пункта нет, найдите её через Пуск.</li>
+    <li>Слева: «Параметры 3D» → «Управление параметрами 3D» → вкладка «Программные настройки» → выберите <b>Counter-Strike 2</b> (cs2.exe). Если игры нет в списке, нажмите «Добавить».</li>
+    <li>Выставьте:
+      <ul class="plain">
+        <li>Режим управления электропитанием — максимальная производительность</li>
+        <li>Вертикальный синхроимпульс — выкл.</li>
+        <li>Макс. частота кадров — выкл. (лимит лучше задавать в игре)</li>
+        <li>Режим низкой задержки — вкл.</li>
+        <li>Фильтрация текстур, качество — высокая производительность</li>
+        <li>Тройная буферизация — выкл.</li>
+        <li>Размер кэша шейдеров — 10 ГБ или без ограничений</li>
+      </ul>
+    </li>
+    <li>Слева: «Дисплей» → «Изменение разрешения» → поставьте максимальную герцовку монитора (например 144 Гц, а не 60).</li>
+    <li>Кабель монитора должен идти в видеокарту, а не в материнскую плату.</li>
+    <li>Нажмите «Применить».</li>
+  </ol>
+  <p class="soft">Если монитор поддерживает G-SYNC, включите его и поставьте лимит FPS в игре на 3 ниже герцовки (141 при 144 Гц).</p>
+  <p>В самой игре включите NVIDIA Reflex Low Latency.</p>
+  <p class="btn-row"><a class="btn-secondary" href="guide_nvidia.txt" download="guide_nvidia.txt">⬇ Скачать текстовый гайд NVIDIA</a></p>
+</div>
+
+    
+<div data-gpu="amd">
+  <p>Сначала обновите драйвер: AMD Software → шестерёнка → «Обновления». Потом перезагрузите ПК.</p>
+  <ol class="plain">
+    <li>Правой кнопкой по рабочему столу → «AMD Software: Adrenalin Edition».</li>
+    <li>Вверху: «Игры» → выберите <b>Counter-Strike 2</b>. Если игры нет, нажмите «Добавить игру».</li>
+    <li>Вкладка «Графика»:
+      <ul class="plain">
+        <li>Radeon Anti-Lag — включено</li>
+        <li>Radeon Boost — выключено</li>
+        <li>Radeon Chill — выключено</li>
+        <li>Radeon Enhanced Sync — выключено</li>
+        <li>Ждать вертикального обновления — всегда выключено</li>
+        <li>AMD FreeSync — включено, если монитор поддерживает</li>
+        <li>Качество фильтрации текстур — производительность</li>
+      </ul>
+    </li>
+    <li>Проверьте, что монитор работает на максимальной герцовке.</li>
+    <li>Кабель монитора должен идти в видеокарту.</li>
+  </ol>
+  <p class="soft">Не включайте разгон без опыта и не ставьте сторонние «оптимизаторы драйвера».</p>
+  
+  <p class="btn-row"><a class="btn-secondary" href="guide_amd.txt" download="guide_amd.txt">⬇ Скачать текстовый гайд AMD</a></p>
+</div>
+
+    
+<div data-gpu="intel">
+  <p>Сначала обновите драйвер Intel Graphics (сайт intel.com или Intel Driver &amp; Support Assistant). Потом перезагрузите ПК.</p>
+  <ol class="plain">
+    <li>Откройте Intel Graphics Command Center / Intel Graphics Software. Для Arc — Intel Arc Control.</li>
+    <li>Раздел «Игры» → добавьте <b>Counter-Strike 2</b>, если его нет (cs2.exe).</li>
+    <li>Выставьте: вертикальная синхронизация выкл., низкая задержка вкл., ограничение FPS выкл.</li>
+    <li>Windows: Параметры → Система → Дисплей → Графика → Counter-Strike 2 → «Высокая производительность».</li>
+    <li>Режим питания Windows — максимальная производительность. На ноутбуке подключите зарядку.</li>
+    <li>Параметры → Система → Дисплей → расширенные параметры → максимальная герцовка.</li>
+  </ol>
+  <p class="soft">На встроенной графике Intel сильно помогает вторая планка оперативной памяти. Если FPS мало, снизьте разрешение или масштаб 3D до 75–85%.</p>
+  <p class='soft'>На встроенной графике включите FSR «Производительность» и низкие настройки.</p>
+  <p class="btn-row"><a class="btn-secondary" href="guide_intel.txt" download="guide_intel.txt">⬇ Скачать текстовый гайд Intel</a></p>
+</div>
+
+  </div>
+</section>
+
+<section class="step">
+  <div class="step-head"><div class="badge">4</div><div><h2>Ускорьте Windows и проверьте результат</h2><p>После оптимизатора перезагрузите ПК и снова замерьте FPS.</p></div></div>
+  <div class="step-body">
+    
+<p>Оптимизатор делает несколько безопасных вещей:</p>
+<ul class="plain">
+  <li>включает режим высокой производительности;</li>
+  <li>включает игровой режим Windows и выключает фоновую запись Game Bar;</li>
+  <li>чистит временный кэш шейдеров и временные файлы (ваши документы не трогает);</li>
+  <li>очищает DNS и отключает энергосбережение сетевой карты.</li>
+</ul>
+<p class="soft">После очистки кэша первый запуск игры может 1–2 минуты чуть подтормаживать, пока кэш соберётся заново. Это нормально.</p>
+
+    <div class="btn-row"><a class="btn" href="01_OPTIMIZE_WINDOWS.bat" download="01_OPTIMIZE_WINDOWS.bat">⬇ Скачать оптимизатор Windows</a></div>
+    
+<div class="callout">
+  <b>Как запустить файл оптимизации</b>
+  <ol class="plain">
+    <li>Скачайте файл кнопкой выше. Он попадёт в папку «Загрузки».</li>
+    <li>Нажмите по нему <b>правой кнопкой мыши</b> → <b>«Запуск от имени администратора»</b>.</li>
+    <li>Если Windows покажет синее окно SmartScreen, нажмите <b>«Подробнее»</b> → <b>«Выполнить в любом случае»</b>.</li>
+    <li>Дождитесь слова DONE / ГОТОВО и перезагрузите компьютер.</li>
+  </ol>
+  <p class="soft">Надписи внутри файла на английском — так он одинаково работает на любой Windows. Если открыть файл обычным двойным щелчком, он попросит права администратора и закроется. Это нормально: запустите его правой кнопкой.</p>
+</div>
+
+    <div class="safe"><b>Проверка:</b> FPS стал выше или ровнее, фризов меньше, монитор на своей герцовке, autoexec загружается.</div>
+  </div>
+</section>
+
+
+<section class="rollback" id="rollback">
+  <h2>Как откатить всё назад</h2>
+  <p>Ничего страшного, если результат не понравится. Всё можно вернуть.</p>
+  <ol class="plain">
+    <li>Удалите +exec autoexec.cfg из параметров запуска Steam и сам файл autoexec.cfg. Если настройки съехали, верните копию config.cfg.</li>
+    <li>Чтобы вернуть настройки Windows, скачайте кнопку отката, нажмите правой кнопкой → «Запуск от имени администратора» и перезагрузите ПК.</li>
+  </ol>
+  <div class="btn-row">
+    <a class="btn-rollback" href="02_ROLLBACK.bat" download="02_ROLLBACK.bat">⬇ Скачать кнопку отката Windows</a>
+  </div>
+  <p class="soft">Скрипты не трогают антивирус, брандмауэр, обновления Windows и личные файлы.</p>
+</section>
+
+
+<details class="files">
+  <summary>Показать все файлы комплекта</summary>
+  <div class="files-body">
+    <p class="soft">Это полный список на случай, если нужен конкретный файл. Для обычной установки достаточно кнопок в шагах выше.</p>
+    <ul class="file-list">
+      <li><a href="00_START_HERE.txt" download="00_START_HERE.txt">Краткая памятка</a><span>Старый текстовый файл «начни отсюда»</span></li><li><a href="01_OPTIMIZE_WINDOWS.bat" download="01_OPTIMIZE_WINDOWS.bat">Оптимизатор Windows</a><span>Запуск от имени администратора</span></li><li><a href="02_ROLLBACK.bat" download="02_ROLLBACK.bat">Откат Windows</a><span>Возвращает настройки системы</span></li><li><a href="autoexec.cfg" download="autoexec.cfg">Конфиг CS2</a><span>Нужен всем, кладётся в папку cfg</span></li><li><a href="guide_install.txt" download="guide_install.txt">Установка autoexec</a><span>Текстовая версия шагов</span></li><li><a href="guide_cs2_video.txt" download="guide_cs2_video.txt">Пресеты графики</a><span>Слабый, средний и мощный ПК</span></li><li><a href="guide_nvidia.txt" download="guide_nvidia.txt">Гайд NVIDIA</a><span>Панель управления NVIDIA</span></li><li><a href="guide_amd.txt" download="guide_amd.txt">Гайд AMD</a><span>AMD Software</span></li><li><a href="guide_intel.txt" download="guide_intel.txt">Гайд Intel</a><span>Графика Intel</span></li>
+    </ul>
+  </div>
+</details>
+
+
+    </div>
+    <section class="card">
+      <h2>Если что-то не скачивается</h2>
+      <p class="muted">Нажмите кнопку — файл сохранится в «Загрузки». Если браузер открыл текст вместо скачивания, нажмите правой кнопкой по ссылке → «Сохранить как» и оставьте то же имя файла.</p>
+      <p class="muted">Если шаг не получается, напишите в чат заказа и пришлите скриншот. Поможем.</p>
+    </section>
+  </main>
+  <footer class="footer">Понятные шаги на русском · можно закрыть страницу и вернуться позже</footer>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
