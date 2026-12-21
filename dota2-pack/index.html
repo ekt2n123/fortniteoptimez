@@ -15,7 +15,7 @@
   </header>
   <main class="wrap">
     <section class="hero">
-      <div class="kicker">Комплект Dota 2</div>
+      <div class="kicker">Версия 2.0 · Комплект Dota 2</div>
       <h1>Сделайте Dota 2 плавнее</h1>
       <p class="lead">Скачайте конфиг, выберите ПК и видеокарту, затем выставьте графику по подсказкам на странице.</p>
       <div class="pills">
@@ -150,14 +150,16 @@
   <div class="step-body">
     <div class="meta-row"><span class="chip">Что это даёт: меньше фоновой нагрузки</span><span class="chip">Около 3 минут</span></div>
     
-<p>Оптимизатор делает несколько безопасных вещей:</p>
+<p>Оптимизатор версии 2.0 делает несколько безопасных вещей:</p>
 <ul class="plain">
-  <li>включает режим высокой производительности;</li>
+  <li>сам определяет процессор: для AMD Ryzen оставляет схему «Сбалансированная» (она лучше для Ryzen), для Intel включает «Высокую производительность»;</li>
   <li>включает игровой режим Windows и выключает фоновую запись Game Bar;</li>
-  <li>чистит временный кэш шейдеров и временные файлы (ваши документы не трогает);</li>
-  <li>очищает DNS и отключает энергосбережение сетевой карты.</li>
+  <li>повышает приоритет игры в Windows (MMCSS) и активного окна — меньше микрофризов и просадок;</li>
+  <li>отключает прозрачность интерфейса, задержку меню и фоновые приложения;</li>
+  <li>чистит только временные файлы и DNS. Кэш шейдеров не трогает, поэтому нет просадок в первые минуты игры;</li>
+  <li>отключает энергосбережение сетевой карты.</li>
 </ul>
-<p class="soft">После очистки кэша первый запуск игры может 1–2 минуты чуть подтормаживать, пока кэш соберётся заново. Это нормально.</p>
+<p class="soft">Перед изменениями сохраняется резервная копия всех настроек. Вернуть всё назад можно кнопкой отката.</p>
 
     <div class="btn-row"><a class="btn" href="01_OPTIMIZE_WINDOWS.bat" download="01_OPTIMIZE_WINDOWS.bat">⬇ Скачать оптимизатор Windows</a></div>
     
@@ -197,7 +199,7 @@
   <div class="files-body">
     <p class="soft">Это полный список на случай, если нужен конкретный файл. Для обычной установки достаточно кнопок в шагах выше.</p>
     <ul class="file-list">
-      <li><a href="00_START_HERE.txt" download="00_START_HERE.txt">Краткая памятка</a><span>Старый текстовый файл</span></li><li><a href="01_OPTIMIZE_WINDOWS.bat" download="01_OPTIMIZE_WINDOWS.bat">Оптимизатор Windows</a><span>Запуск от имени администратора</span></li><li><a href="02_ROLLBACK.bat" download="02_ROLLBACK.bat">Откат Windows</a><span>Возвращает настройки системы</span></li><li><a href="autoexec.cfg" download="autoexec.cfg">Конфиг Dota 2</a><span>Нужен всем</span></li><li><a href="video_LOW.txt" download="video_LOW.txt">Образец видео для слабого ПК</a><span>Можно сверить с меню игры</span></li><li><a href="video_MID.txt" download="video_MID.txt">Образец видео для среднего и мощного ПК</a><span>Можно сверить с меню игры</span></li><li><a href="guide_install.txt" download="guide_install.txt">Установка и таблица видео</a><span>Текстовая версия шагов</span></li><li><a href="guide_nvidia.txt" download="guide_nvidia.txt">Гайд NVIDIA</a><span>Панель NVIDIA</span></li><li><a href="guide_amd.txt" download="guide_amd.txt">Гайд AMD</a><span>AMD Software</span></li><li><a href="guide_intel.txt" download="guide_intel.txt">Гайд Intel</a><span>Графика Intel</span></li>
+      <li><a href="00_START_HERE.txt" download="00_START_HERE.txt">Краткая памятка</a><span>Старый текстовый файл</span></li><li><a href="01_OPTIMIZE_WINDOWS.bat" download="01_OPTIMIZE_WINDOWS.bat">Оптимизатор Windows</a><span>Запуск от имени администратора</span></li><li><a href="02_ROLLBACK.bat" download="02_ROLLBACK.bat">Откат Windows</a><span>Возвращает настройки системы</span></li><li><a href="03_CLEAR_SHADER_CACHE_OPTIONAL.bat" download="03_CLEAR_SHADER_CACHE_OPTIONAL.bat">Очистка кэша шейдеров (по желанию)</a><span>Только после переустановки драйвера</span></li><li><a href="autoexec.cfg" download="autoexec.cfg">Конфиг Dota 2</a><span>Нужен всем</span></li><li><a href="video_LOW.txt" download="video_LOW.txt">Образец видео для слабого ПК</a><span>Можно сверить с меню игры</span></li><li><a href="video_MID.txt" download="video_MID.txt">Образец видео для среднего и мощного ПК</a><span>Можно сверить с меню игры</span></li><li><a href="guide_install.txt" download="guide_install.txt">Установка и таблица видео</a><span>Текстовая версия шагов</span></li><li><a href="guide_nvidia.txt" download="guide_nvidia.txt">Гайд NVIDIA</a><span>Панель NVIDIA</span></li><li><a href="guide_amd.txt" download="guide_amd.txt">Гайд AMD</a><span>AMD Software</span></li><li><a href="guide_intel.txt" download="guide_intel.txt">Гайд Intel</a><span>Графика Intel</span></li>
     </ul>
   </div>
 </details>
